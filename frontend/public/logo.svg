@@ -1,0 +1,43 @@
+<svg width="128" height="128" viewBox="30 15 240 190" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="diagonalLines" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(135)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#d9b16b" stroke-width="3"/>
+    </pattern>
+  </defs>
+
+  <!-- Left Pillar -->
+  <path
+    d="M40 180 L40 80 L95 35 L110 50 L80 80 L80 180 Z"
+    fill="#d9a64a"
+  />
+
+  <!-- House Outline -->
+  <path
+    d="M105 180
+       L105 75
+       L170 20
+       L260 95
+       L260 180
+       L220 180
+       L220 95
+       L170 55
+       L145 75
+       L145 180 Z"
+    fill="#d9a64a"
+  />
+
+  <!-- Inner striped area -->
+  <path
+  d="M145 95
+     L170 70
+     L220 110
+     L220 180
+     L145 180 Z"
+  fill="#f2c46d"
+/>
+
+  <!-- H shape -->
+  <rect x="155" y="95" width="18" height="85" fill="#d9a64a"/>
+  <rect x="155" y="120" width="45" height="18" fill="#d9a64a"/>
+  <rect x="182" y="95" width="18" height="85" fill="#d9a64a"/>
+</svg>
